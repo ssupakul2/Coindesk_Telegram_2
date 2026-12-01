@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0728,
+    "high_water_mark": 0.0732,
     "status": "open"
   },
   "BNB": {
@@ -66,17 +66,17 @@
   "ETH": {
     "entry_price": 1650.11,
     "entry_time": "2026-11-28T12:27:53.881688+00:00",
-    "sl": 1650.11,
+    "sl": 1675.1292857142857,
     "original_sl": 1516.6612499999999,
     "tp1": 1704.76335,
     "tp2": 1727.465,
     "tier": "major",
     "atr_at_entry": 30.696428571428555,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 1701.04,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 1711.0,
     "status": "open"
   }
 }
