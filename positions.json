@@ -40,11 +40,11 @@
     "tp2": 0.07623,
     "tier": "mid",
     "atr_at_entry": 0.0020000000000000018,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0732,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 0.0736,
     "status": "open"
   },
   "BNB": {
