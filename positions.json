@@ -34,7 +34,7 @@
   "OP": {
     "entry_price": 0.0702,
     "entry_time": "2026-11-27T15:27:49.689038+00:00",
-    "sl": 0.06583499999999999,
+    "sl": 0.0702,
     "original_sl": 0.06583499999999999,
     "tp1": 0.073215,
     "tp2": 0.07623,
@@ -44,13 +44,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0714,
+    "high_water_mark": 0.0728,
     "status": "open"
   },
   "BNB": {
     "entry_price": 553.76,
     "entry_time": "2026-11-27T21:27:49.243163+00:00",
-    "sl": 525.141,
+    "sl": 553.76,
     "original_sl": 525.141,
     "tp1": 567.6947964285714,
     "tp2": 581.6295928571428,
@@ -60,13 +60,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 559.27,
+    "high_water_mark": 563.22,
     "status": "open"
   },
   "ETH": {
     "entry_price": 1650.11,
     "entry_time": "2026-11-28T12:27:53.881688+00:00",
-    "sl": 1516.6612499999999,
+    "sl": 1650.11,
     "original_sl": 1516.6612499999999,
     "tp1": 1704.76335,
     "tp2": 1727.465,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1675.47,
+    "high_water_mark": 1698.91,
     "status": "open"
   }
 }
