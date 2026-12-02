@@ -63,20 +63,20 @@
     "high_water_mark": 568.18,
     "status": "open"
   },
-  "ETH": {
-    "entry_price": 1650.11,
-    "entry_time": "2026-11-28T12:27:53.881688+00:00",
-    "sl": 1675.1292857142857,
-    "original_sl": 1516.6612499999999,
-    "tp1": 1704.76335,
-    "tp2": 1727.465,
-    "tier": "major",
-    "atr_at_entry": 30.696428571428555,
-    "tp1_hit": true,
+  "TRX": {
+    "entry_price": 0.2891,
+    "entry_time": "2026-12-02T00:24:51.889810+00:00",
+    "sl": 0.27464500000000003,
+    "original_sl": 0.27464500000000003,
+    "tp1": 0.2962718750000001,
+    "tp2": 0.3034437500000001,
+    "tier": "mid",
+    "atr_at_entry": 0.0025500000000000128,
+    "tp1_hit": false,
     "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 1711.0,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.2891,
     "status": "open"
   }
 }
