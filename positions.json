@@ -1,20 +1,4 @@
 {
-  "AVAX": {
-    "entry_price": 7.056,
-    "entry_time": "2026-11-23T15:27:53.984110+00:00",
-    "sl": 6.22915,
-    "original_sl": 6.22915,
-    "tp1": 7.34976,
-    "tp2": 7.6435200000000005,
-    "tier": "mid",
-    "atr_at_entry": 0.1645714285714286,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 7.056,
-    "status": "open"
-  },
   "FLOKI": {
     "entry_price": 1.696e-05,
     "entry_time": "2026-11-23T18:27:58.513248+00:00",
@@ -45,22 +29,6 @@
     "partial_closed": true,
     "remaining_size_pct": 0.5,
     "high_water_mark": 0.0736,
-    "status": "open"
-  },
-  "BNB": {
-    "entry_price": 553.76,
-    "entry_time": "2026-11-27T21:27:49.243163+00:00",
-    "sl": 559.7664285714285,
-    "original_sl": 525.141,
-    "tp1": 567.6947964285714,
-    "tp2": 581.6295928571428,
-    "tier": "mid",
-    "atr_at_entry": 9.019285714285713,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 568.18,
     "status": "open"
   },
   "TRX": {
