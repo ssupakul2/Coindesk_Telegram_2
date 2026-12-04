@@ -15,22 +15,6 @@
     "high_water_mark": 1.696e-05,
     "status": "open"
   },
-  "BNB": {
-    "entry_price": 508.74,
-    "entry_time": "2026-12-03T12:27:50.254722+00:00",
-    "sl": 508.74,
-    "original_sl": 483.303,
-    "tp1": 533.4365892857144,
-    "tp2": 558.1331785714286,
-    "tier": "mid",
-    "atr_at_entry": 10.903571428571443,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 525.04,
-    "status": "open"
-  },
   "SOL": {
     "entry_price": 66.96,
     "entry_time": "2026-12-03T15:27:53.432891+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 1596.61,
+    "status": "open"
+  },
+  "OP": {
+    "entry_price": 0.0722,
+    "entry_time": "2026-12-04T09:24:56.833297+00:00",
+    "sl": 0.067165,
+    "original_sl": 0.067165,
+    "tp1": 0.07864464285714286,
+    "tp2": 0.0850892857142857,
+    "tier": "mid",
+    "atr_at_entry": 0.002864285714285713,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.0722,
     "status": "open"
   }
 }
