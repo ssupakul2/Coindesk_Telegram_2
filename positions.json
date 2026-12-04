@@ -25,9 +25,9 @@
     "tier": "major",
     "atr_at_entry": 33.90642857142853,
     "tp1_hit": true,
-    "tp1_5_hit": false,
+    "tp1_5_hit": true,
     "partial_closed": true,
-    "remaining_size_pct": 0.5,
+    "remaining_size_pct": 0.25,
     "high_water_mark": 1656.54,
     "status": "open"
   },
