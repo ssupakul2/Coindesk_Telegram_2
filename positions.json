@@ -15,22 +15,6 @@
     "high_water_mark": 1.696e-05,
     "status": "open"
   },
-  "ETH": {
-    "entry_price": 1555.97,
-    "entry_time": "2026-12-03T09:24:50.125430+00:00",
-    "sl": 1604.7457142857143,
-    "original_sl": 1517.07075,
-    "tp1": 1598.6921,
-    "tp2": 1641.4142,
-    "tier": "major",
-    "atr_at_entry": 33.90642857142853,
-    "tp1_hit": true,
-    "tp1_5_hit": true,
-    "partial_closed": true,
-    "remaining_size_pct": 0.25,
-    "high_water_mark": 1656.54,
-    "status": "open"
-  },
   "BNB": {
     "entry_price": 508.74,
     "entry_time": "2026-12-03T12:27:50.254722+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 3.58e-06,
+    "status": "open"
+  },
+  "ETH": {
+    "entry_price": 1596.61,
+    "entry_time": "2026-12-04T03:24:53.492943+00:00",
+    "sl": 1525.08525,
+    "original_sl": 1525.08525,
+    "tp1": 1694.1293714285714,
+    "tp2": 1791.6487428571427,
+    "tier": "major",
+    "atr_at_entry": 53.50857142857141,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 1596.61,
     "status": "open"
   }
 }
