@@ -15,22 +15,6 @@
     "high_water_mark": 1.696e-05,
     "status": "open"
   },
-  "SOL": {
-    "entry_price": 66.96,
-    "entry_time": "2026-12-03T15:27:53.432891+00:00",
-    "sl": 66.96,
-    "original_sl": 60.8855,
-    "tp1": 71.505,
-    "tp2": 76.04999999999998,
-    "tier": "mid",
-    "atr_at_entry": 1.9999999999999976,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 69.77,
-    "status": "open"
-  },
   "SHIB": {
     "entry_price": 3.53e-06,
     "entry_time": "2026-12-03T15:27:53.739694+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 0.0729,
+    "status": "open"
+  },
+  "XRP": {
+    "entry_price": 0.8049,
+    "entry_time": "2026-12-04T15:27:49.861756+00:00",
+    "sl": 0.7646549999999999,
+    "original_sl": 0.7646549999999999,
+    "tp1": 0.881878125,
+    "tp2": 0.9588562499999999,
+    "tier": "mid",
+    "atr_at_entry": 0.02874999999999999,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.8049,
     "status": "open"
   }
 }
