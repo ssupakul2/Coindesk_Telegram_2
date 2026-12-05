@@ -1,20 +1,4 @@
 {
-  "TRX": {
-    "entry_price": 0.2723,
-    "entry_time": "2026-12-04T21:27:49.449569+00:00",
-    "sl": 0.258685,
-    "original_sl": 0.258685,
-    "tp1": 0.2812865,
-    "tp2": 0.2915053571428571,
-    "tier": "mid",
-    "atr_at_entry": 0.003414285714285707,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.2723,
-    "status": "open"
-  },
   "ADA": {
     "entry_price": 0.1204,
     "entry_time": "2026-12-05T00:24:43.487432+00:00",
