@@ -1,52 +1,4 @@
 {
-  "SHIB": {
-    "entry_price": 3.53e-06,
-    "entry_time": "2026-12-03T15:27:53.739694+00:00",
-    "sl": 3.1096e-06,
-    "original_sl": 3.1096e-06,
-    "tp1": 3.765575e-06,
-    "tp2": 4.00115e-06,
-    "tier": "small",
-    "atr_at_entry": 8.999999999999996e-08,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 3.58e-06,
-    "status": "open"
-  },
-  "OP": {
-    "entry_price": 0.0722,
-    "entry_time": "2026-12-04T09:24:56.833297+00:00",
-    "sl": 0.067165,
-    "original_sl": 0.067165,
-    "tp1": 0.07864464285714286,
-    "tp2": 0.0850892857142857,
-    "tier": "mid",
-    "atr_at_entry": 0.002864285714285713,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0729,
-    "status": "open"
-  },
-  "XRP": {
-    "entry_price": 0.8049,
-    "entry_time": "2026-12-04T15:27:49.861756+00:00",
-    "sl": 0.7646549999999999,
-    "original_sl": 0.7646549999999999,
-    "tp1": 0.881878125,
-    "tp2": 0.9588562499999999,
-    "tier": "mid",
-    "atr_at_entry": 0.02874999999999999,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.8049,
-    "status": "open"
-  },
   "TRX": {
     "entry_price": 0.2723,
     "entry_time": "2026-12-04T21:27:49.449569+00:00",
@@ -63,20 +15,20 @@
     "high_water_mark": 0.2723,
     "status": "open"
   },
-  "SUI": {
-    "entry_price": 0.6108,
-    "entry_time": "2026-12-04T21:27:49.504077+00:00",
-    "sl": 0.556784,
-    "original_sl": 0.556784,
-    "tp1": 0.694599375,
-    "tp2": 0.77839875,
-    "tier": "small",
-    "atr_at_entry": 0.02902142857142858,
+  "ADA": {
+    "entry_price": 0.1204,
+    "entry_time": "2026-12-05T00:24:43.487432+00:00",
+    "sl": 0.11315714285714285,
+    "original_sl": 0.11315714285714285,
+    "tp1": 0.1394125,
+    "tp2": 0.158425,
+    "tier": "mid",
+    "atr_at_entry": 0.007242857142857146,
     "tp1_hit": false,
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.6108,
+    "high_water_mark": 0.1204,
     "status": "open"
   }
 }
