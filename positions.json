@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 46370.01,
+    "high_water_mark": 46603.51,
     "status": "open"
   },
   "DOGE": {
@@ -66,7 +66,7 @@
   "BNB": {
     "entry_price": 419.51,
     "entry_time": "2026-12-05T15:27:47.089750+00:00",
-    "sl": 394.05285714285714,
+    "sl": 419.51,
     "original_sl": 394.05285714285714,
     "tp1": 497.50995,
     "tp2": 560.797142857143,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 456.41,
+    "high_water_mark": 461.3,
     "status": "open"
   }
 }
