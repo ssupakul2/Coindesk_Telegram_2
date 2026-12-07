@@ -2,7 +2,7 @@
   "ADA": {
     "entry_price": 0.1204,
     "entry_time": "2026-12-05T00:24:43.487432+00:00",
-    "sl": 0.11315714285714285,
+    "sl": 0.1204,
     "original_sl": 0.11315714285714285,
     "tp1": 0.1394125,
     "tp2": 0.158425,
@@ -12,13 +12,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1293,
+    "high_water_mark": 0.1302,
     "status": "open"
   },
   "BTC": {
     "entry_price": 44365.81,
     "entry_time": "2026-12-05T03:24:49.677830+00:00",
-    "sl": 41387.47928571428,
+    "sl": 44365.81,
     "original_sl": 41387.47928571428,
     "tp1": 50910.691744642856,
     "tp2": 57455.573489285714,
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 46952.18,
+    "high_water_mark": 48047.16,
     "status": "open"
   },
   "DOGE": {
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0495,
+    "high_water_mark": 0.05011,
     "status": "open"
   },
   "AVAX": {
@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 5.733,
+    "high_water_mark": 5.789,
     "status": "open"
   },
   "BNB": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 461.3,
+    "high_water_mark": 462.53,
     "status": "open"
   }
 }
