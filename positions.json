@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1302,
+    "high_water_mark": 0.1317,
     "status": "open"
   },
   "BTC": {
@@ -28,13 +28,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 48047.16,
+    "high_water_mark": 48502.71,
     "status": "open"
   },
   "DOGE": {
     "entry_price": 0.04573,
     "entry_time": "2026-12-05T03:24:50.053954+00:00",
-    "sl": 0.0420716,
+    "sl": 0.04573,
     "original_sl": 0.0420716,
     "tp1": 0.05451054464285714,
     "tp2": 0.06329108928571428,
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.05011,
+    "high_water_mark": 0.05052,
     "status": "open"
   },
   "AVAX": {
@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 5.789,
+    "high_water_mark": 5.837,
     "status": "open"
   },
   "BNB": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 462.53,
+    "high_water_mark": 467.0,
     "status": "open"
   }
 }
