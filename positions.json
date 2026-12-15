@@ -1,20 +1,4 @@
 {
-  "BTC": {
-    "entry_price": 44365.81,
-    "entry_time": "2026-12-05T03:24:49.677830+00:00",
-    "sl": 44365.81,
-    "original_sl": 41387.47928571428,
-    "tp1": 50910.691744642856,
-    "tp2": 57455.573489285714,
-    "tier": "major",
-    "atr_at_entry": 2978.3307142857143,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 50753.95,
-    "status": "open"
-  },
   "AVAX": {
     "entry_price": 5.468,
     "entry_time": "2026-12-05T06:24:45.800239+00:00",
@@ -60,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 2.282,
+    "high_water_mark": 2.298,
     "status": "open"
   }
 }
