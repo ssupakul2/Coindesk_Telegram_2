@@ -15,22 +15,6 @@
     "high_water_mark": 50753.95,
     "status": "open"
   },
-  "DOGE": {
-    "entry_price": 0.04573,
-    "entry_time": "2026-12-05T03:24:50.053954+00:00",
-    "sl": 0.04573,
-    "original_sl": 0.0420716,
-    "tp1": 0.05451054464285714,
-    "tp2": 0.06329108928571428,
-    "tier": "small",
-    "atr_at_entry": 0.0028907142857142847,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.05055,
-    "status": "open"
-  },
   "AVAX": {
     "entry_price": 5.468,
     "entry_time": "2026-12-05T06:24:45.800239+00:00",
