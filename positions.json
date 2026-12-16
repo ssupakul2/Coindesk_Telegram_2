@@ -62,5 +62,21 @@
     "remaining_size_pct": 1.0,
     "high_water_mark": 1400.8,
     "status": "open"
+  },
+  "BTC": {
+    "entry_price": 44055.04,
+    "entry_time": "2026-12-16T12:27:49.617197+00:00",
+    "sl": 42583.125,
+    "original_sl": 42583.125,
+    "tp1": 45877.951942857144,
+    "tp2": 47700.86388571429,
+    "tier": "major",
+    "atr_at_entry": 1125.2542857142855,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 44055.04,
+    "status": "open"
   }
 }
