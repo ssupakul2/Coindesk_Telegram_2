@@ -62,5 +62,21 @@
     "remaining_size_pct": 1.0,
     "high_water_mark": 0.5459,
     "status": "open"
+  },
+  "ETH": {
+    "entry_price": 1398.65,
+    "entry_time": "2026-12-16T03:24:45.826895+00:00",
+    "sl": 1337.0759999999998,
+    "original_sl": 1337.0759999999998,
+    "tp1": 1453.4688339285715,
+    "tp2": 1508.2876678571429,
+    "tier": "major",
+    "atr_at_entry": 34.97214285714282,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 1398.65,
+    "status": "open"
   }
 }
