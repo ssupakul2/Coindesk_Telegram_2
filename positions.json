@@ -34,7 +34,7 @@
   "BTC": {
     "entry_price": 44055.04,
     "entry_time": "2026-12-16T12:27:49.617197+00:00",
-    "sl": 42583.125,
+    "sl": 44055.04,
     "original_sl": 42583.125,
     "tp1": 45877.951942857144,
     "tp2": 47700.86388571429,
@@ -44,29 +44,29 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 44862.35,
+    "high_water_mark": 45005.7,
     "status": "open"
   },
   "ADA": {
     "entry_price": 0.1175,
     "entry_time": "2026-12-16T18:27:57.370353+00:00",
-    "sl": 0.1175,
+    "sl": 0.12157142857142857,
     "original_sl": 0.11086499999999999,
     "tp1": 0.12282767857142857,
     "tp2": 0.12815535714285714,
     "tier": "mid",
     "atr_at_entry": 0.0027857142857142863,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1216,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 0.1243,
     "status": "open"
   },
   "DOGE": {
     "entry_price": 0.04355,
     "entry_time": "2026-12-16T21:29:14.250387+00:00",
-    "sl": 0.039192,
+    "sl": 0.04355,
     "original_sl": 0.039192,
     "tp1": 0.046634669642857146,
     "tp2": 0.04971933928571429,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.04476,
+    "high_water_mark": 0.04518,
     "status": "open"
   }
 }
