@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.5459,
+    "high_water_mark": 0.5512,
     "status": "open"
   },
   "BTC": {
@@ -50,17 +50,17 @@
   "ADA": {
     "entry_price": 0.1175,
     "entry_time": "2026-12-16T18:27:57.370353+00:00",
-    "sl": 0.12157142857142857,
+    "sl": 0.12273571428571428,
     "original_sl": 0.11086499999999999,
     "tp1": 0.12282767857142857,
     "tp2": 0.12815535714285714,
     "tier": "mid",
     "atr_at_entry": 0.0027857142857142863,
     "tp1_hit": true,
-    "tp1_5_hit": false,
+    "tp1_5_hit": true,
     "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 0.1243,
+    "remaining_size_pct": 0.25,
+    "high_water_mark": 0.1255,
     "status": "open"
   },
   "DOGE": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.04518,
+    "high_water_mark": 0.0454,
     "status": "open"
   }
 }
