@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.5632,
+    "high_water_mark": 0.5656,
     "status": "open"
   },
   "BTC": {
@@ -60,13 +60,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.04608,
+    "high_water_mark": 0.04648,
     "status": "open"
   },
   "TRX": {
     "entry_price": 0.2787,
     "entry_time": "2026-12-17T12:27:46.073083+00:00",
-    "sl": 0.262675,
+    "sl": 0.2787,
     "original_sl": 0.262675,
     "tp1": 0.2825825357142857,
     "tp2": 0.28646507142857147,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.2787,
+    "high_water_mark": 0.2809,
     "status": "open"
   }
 }
