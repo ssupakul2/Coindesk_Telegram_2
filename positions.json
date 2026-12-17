@@ -18,7 +18,7 @@
   "SUI": {
     "entry_price": 0.5414,
     "entry_time": "2026-12-15T09:24:45.635020+00:00",
-    "sl": 0.5608285714285715,
+    "sl": 0.5628642857142858,
     "original_sl": 0.49808800000000003,
     "tp1": 0.570732,
     "tp2": 0.5859935,
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 0.5764,
+    "high_water_mark": 0.5773,
     "status": "open"
   },
   "BTC": {
