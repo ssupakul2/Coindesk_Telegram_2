@@ -47,22 +47,6 @@
     "high_water_mark": 46262.49,
     "status": "open"
   },
-  "DOGE": {
-    "entry_price": 0.04355,
-    "entry_time": "2026-12-16T21:29:14.250387+00:00",
-    "sl": 0.04637071428571428,
-    "original_sl": 0.039192,
-    "tp1": 0.046634669642857146,
-    "tp2": 0.04971933928571429,
-    "tier": "small",
-    "atr_at_entry": 0.001192142857142858,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 0.04758,
-    "status": "open"
-  },
   "TRX": {
     "entry_price": 0.2787,
     "entry_time": "2026-12-17T12:27:46.073083+00:00",
