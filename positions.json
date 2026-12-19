@@ -12,13 +12,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 6.132,
+    "high_water_mark": 6.184,
     "status": "open"
   },
   "BTC": {
     "entry_price": 44579.09,
     "entry_time": "2026-12-18T03:24:42.642684+00:00",
-    "sl": 45839.05142857143,
+    "sl": 45966.78214285715,
     "original_sl": 41600.003249999994,
     "tp1": 46402.242125,
     "tp2": 48225.39425,
@@ -28,39 +28,39 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 46901.22,
+    "high_water_mark": 46977.04,
     "status": "open"
   },
   "BNB": {
     "entry_price": 433.3,
     "entry_time": "2026-12-18T06:25:08.375512+00:00",
-    "sl": 444.60928571428576,
+    "sl": 447.115,
     "original_sl": 396.51099999999997,
     "tp1": 446.6444285714286,
     "tp2": 459.98885714285717,
     "tier": "mid",
     "atr_at_entry": 8.314285714285713,
     "tp1_hit": true,
-    "tp1_5_hit": false,
+    "tp1_5_hit": true,
     "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 452.6,
+    "remaining_size_pct": 0.25,
+    "high_water_mark": 455.0,
     "status": "open"
   },
   "SUI": {
     "entry_price": 0.56,
     "entry_time": "2026-12-18T09:24:47.823949+00:00",
-    "sl": 0.5786714285714286,
+    "sl": 0.5907285714285715,
     "original_sl": 0.494592,
     "tp1": 0.5945898392857143,
     "tp2": 0.6291796785714285,
     "tier": "small",
     "atr_at_entry": 0.01427857142857141,
     "tp1_hit": true,
-    "tp1_5_hit": false,
+    "tp1_5_hit": true,
     "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 0.611,
+    "remaining_size_pct": 0.25,
+    "high_water_mark": 0.6228,
     "status": "open"
   },
   "OP": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0655,
+    "high_water_mark": 0.0661,
     "status": "open"
   }
 }
