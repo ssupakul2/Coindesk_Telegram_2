@@ -18,7 +18,7 @@
   "BTC": {
     "entry_price": 44579.09,
     "entry_time": "2026-12-18T03:24:42.642684+00:00",
-    "sl": 45966.78214285715,
+    "sl": 46139.79642857143,
     "original_sl": 41600.003249999994,
     "tp1": 46402.242125,
     "tp2": 48225.39425,
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 46977.04,
+    "high_water_mark": 47130.91,
     "status": "open"
   },
   "BNB": {
