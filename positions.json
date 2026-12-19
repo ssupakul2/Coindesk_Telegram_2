@@ -12,13 +12,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 6.126,
+    "high_water_mark": 6.132,
     "status": "open"
   },
   "BTC": {
     "entry_price": 44579.09,
     "entry_time": "2026-12-18T03:24:42.642684+00:00",
-    "sl": 45742.408571428576,
+    "sl": 45839.05142857143,
     "original_sl": 41600.003249999994,
     "tp1": 46402.242125,
     "tp2": 48225.39425,
@@ -28,29 +28,13 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 46815.79,
-    "status": "open"
-  },
-  "ETH": {
-    "entry_price": 1425.82,
-    "entry_time": "2026-12-18T03:24:42.685392+00:00",
-    "sl": 1513.3642857142859,
-    "original_sl": 1276.96725,
-    "tp1": 1491.2904785714286,
-    "tp2": 1556.760957142857,
-    "tier": "major",
-    "atr_at_entry": 42.37571428571429,
-    "tp1_hit": true,
-    "tp1_5_hit": true,
-    "partial_closed": true,
-    "remaining_size_pct": 0.25,
-    "high_water_mark": 1555.9,
+    "high_water_mark": 46901.22,
     "status": "open"
   },
   "BNB": {
     "entry_price": 433.3,
     "entry_time": "2026-12-18T06:25:08.375512+00:00",
-    "sl": 441.18142857142857,
+    "sl": 444.60928571428576,
     "original_sl": 396.51099999999997,
     "tp1": 446.6444285714286,
     "tp2": 459.98885714285717,
@@ -60,13 +44,13 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 449.3,
+    "high_water_mark": 452.6,
     "status": "open"
   },
   "SUI": {
     "entry_price": 0.56,
     "entry_time": "2026-12-18T09:24:47.823949+00:00",
-    "sl": 0.5732857142857144,
+    "sl": 0.5786714285714286,
     "original_sl": 0.494592,
     "tp1": 0.5945898392857143,
     "tp2": 0.6291796785714285,
@@ -76,7 +60,23 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 0.6056,
+    "high_water_mark": 0.611,
+    "status": "open"
+  },
+  "OP": {
+    "entry_price": 0.0655,
+    "entry_time": "2026-12-19T06:24:49.064121+00:00",
+    "sl": 0.06098999999999999,
+    "original_sl": 0.06098999999999999,
+    "tp1": 0.068138875,
+    "tp2": 0.07077775,
+    "tier": "mid",
+    "atr_at_entry": 0.0016214285714285703,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.0655,
     "status": "open"
   }
 }
