@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 6.041,
+    "high_water_mark": 6.064,
     "status": "open"
   },
   "BTC": {
@@ -34,7 +34,7 @@
   "ETH": {
     "entry_price": 1425.82,
     "entry_time": "2026-12-18T03:24:42.685392+00:00",
-    "sl": 1462.5964285714285,
+    "sl": 1480.6492857142857,
     "original_sl": 1276.96725,
     "tp1": 1491.2904785714286,
     "tp2": 1556.760957142857,
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 1506.0,
+    "high_water_mark": 1519.75,
     "status": "open"
   },
   "BNB": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.5849,
+    "high_water_mark": 0.5934,
     "status": "open"
   }
 }
