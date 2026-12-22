@@ -18,7 +18,7 @@
   "DOGE": {
     "entry_price": 0.04902,
     "entry_time": "2026-12-20T03:24:49.254580+00:00",
-    "sl": 0.0419888,
+    "sl": 0.04902,
     "original_sl": 0.0419888,
     "tp1": 0.0518805375,
     "tp2": 0.054741075,
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.05011,
+    "high_water_mark": 0.05087,
     "status": "open"
   },
   "TRX": {
