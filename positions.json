@@ -34,7 +34,7 @@
   "TRX": {
     "entry_price": 0.2831,
     "entry_time": "2026-12-20T06:24:47.858433+00:00",
-    "sl": 0.26732999999999996,
+    "sl": 0.2831,
     "original_sl": 0.26732999999999996,
     "tp1": 0.285212,
     "tp2": 0.287324,
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.2841,
+    "high_water_mark": 0.2842,
     "status": "open"
   },
   "SUI": {
