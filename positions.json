@@ -46,5 +46,21 @@
     "remaining_size_pct": 1.0,
     "high_water_mark": 1.568e-05,
     "status": "open"
+  },
+  "XRP": {
+    "entry_price": 0.7686,
+    "entry_time": "2026-12-23T18:28:08.477414+00:00",
+    "sl": 0.72086,
+    "original_sl": 0.72086,
+    "tp1": 0.8004546428571429,
+    "tp2": 0.8323092857142858,
+    "tier": "mid",
+    "atr_at_entry": 0.016335714285714294,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.7686,
+    "status": "open"
   }
 }
