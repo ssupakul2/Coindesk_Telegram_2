@@ -50,17 +50,17 @@
   "XRP": {
     "entry_price": 0.7686,
     "entry_time": "2026-12-23T18:28:08.477414+00:00",
-    "sl": 0.7829714285714285,
+    "sl": 0.7860428571428572,
     "original_sl": 0.72086,
     "tp1": 0.8004546428571429,
     "tp2": 0.8323092857142858,
     "tier": "mid",
     "atr_at_entry": 0.016335714285714294,
     "tp1_hit": true,
-    "tp1_5_hit": false,
+    "tp1_5_hit": true,
     "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 0.8178,
+    "remaining_size_pct": 0.25,
+    "high_water_mark": 0.8183,
     "status": "open"
   }
 }
