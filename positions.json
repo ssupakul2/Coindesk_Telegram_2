@@ -62,5 +62,21 @@
     "remaining_size_pct": 0.25,
     "high_water_mark": 0.8291,
     "status": "open"
+  },
+  "SOL": {
+    "entry_price": 60.97,
+    "entry_time": "2026-12-25T21:27:53.908794+00:00",
+    "sl": 56.7245,
+    "original_sl": 56.7245,
+    "tp1": 62.963612499999996,
+    "tp2": 64.957225,
+    "tier": "mid",
+    "atr_at_entry": 1.1507142857142851,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 60.97,
+    "status": "open"
   }
 }
