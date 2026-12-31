@@ -60,23 +60,23 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 61.17,
+    "high_water_mark": 61.23,
     "status": "open"
   },
   "ADA": {
     "entry_price": 0.1246,
     "entry_time": "2026-12-27T21:28:08.717603+00:00",
-    "sl": 0.1246,
+    "sl": 0.12610714285714286,
     "original_sl": 0.11571,
     "tp1": 0.12803842857142858,
     "tp2": 0.13147685714285715,
     "tier": "mid",
     "atr_at_entry": 0.0020285714285714304,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1271,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 0.129,
     "status": "open"
   }
 }
